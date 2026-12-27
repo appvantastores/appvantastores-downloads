@@ -1,3 +1,5 @@
+![Appvanta Stores logo](logo.png)
+
 # Appvanta Stores Downloads
 
 Official application downloads for Appvanta Stores (https://appvantastores.pages.dev).
